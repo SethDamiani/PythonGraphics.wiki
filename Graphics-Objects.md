@@ -1,4 +1,15 @@
-The library provides the following classes of drawable objects: Point, Line, Circle, Oval, Rectangle, Polygon, Image,  Entry, and Text. All objects are initially created unfilled with a black outline. All graphics objects (except Point, Image and Entry) support the following generic set of methods:
+The library provides the following classes of drawable objects: 
+- [Point](#point-object)
+- [Line](#line-object)
+- [Circle](#circle-object)
+- [Rectangle](#rectangle-object)
+- [Oval](#oval-object)
+- [Polygon](#polygon-object)
+- [Text](#text-object)
+- [Entry](#entry-object)
+- [Image](#image-object)
+
+All objects are initially created unfilled with a black outline. All graphics objects (except Point, Image and Entry) support the following generic set of methods:
 
 - **`setFill(color)`**  
   Sets the interior of the object to the given color.  
