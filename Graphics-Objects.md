@@ -1,4 +1,4 @@
-The library provides the following classes of drawable objects: Point, Line, Circle, Oval, Rectangle, Polygon, Entry, and Text. All objects are initially created unfilled with a black outline. All graphics objects (except Point and Entry) support the following generic set of methods:
+The library provides the following classes of drawable objects: Point, Line, Circle, Oval, Rectangle, Polygon, Image,  Entry, and Text. All objects are initially created unfilled with a black outline. All graphics objects (except Point, Image and Entry) support the following generic set of methods:
 
 - **`setFill(color)`**  
   Sets the interior of the object to the given color.  
@@ -230,4 +230,32 @@ Methods:
   Sets the color of the text to color.  
   Note: setFill has the same effect.  
   Example: `inputBox.setTextColor("green")`  
+
+### Image Object
+
+Constructor:
+
+- **`Image(anchorPoint, filename)`**  
+  Constructs an image object from contents of the given file, centered at the given anchor point.   
+  Example: `flowerImage = Image(Point(100,100), "flower.gif") `  
+
+Methods:
+
+- **`getAnchor()`**  
+  Returns the point at which the Image object is centered.  
+  Example: `centerPoint = inputBox.getAnchor()`  
+
+- **`getWidth()`**  
+  Returns the width of the image.  
+  Example: `widthInPixels = flowerImage.getWidth()`  
+
+- **`getHeight()`**  
+  Returns the height of the image.  
+  Example: `heightInPixels = flowerImage.getHeight()`  
+
+- **`getPixel(x, y)`**  
+  Returns a list `[red, green, blue]` of the RGB values of the pixel at position `(x, y)`.   
+  Each value is a number in the range 0-255 indicating the intensity of the corresponding RGB color.  
+  These numbers can be turned into a color string using the color_rgb functionin the Color section of this wiki.  
+  Example: `red, green, blue = flowerImage.getPixel(32,18)`  
 
