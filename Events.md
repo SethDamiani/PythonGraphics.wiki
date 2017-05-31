@@ -47,7 +47,26 @@ Objects can either be drawn during initial setup or inside the loop. The loop mu
   ```  
 
 ## Mouse Hovers
-This section coming soon.
+`graphics.py` supports detecting where the mouse cursor is located within the window. The method to invoke this functionality is as follows: 
+
+- **`checkMousePosition()`**  
+  Returns a `Point` object containing the mouse cursor's current location. Returns `None` ff the mouse cursor is not in the GraphWin.  
+  Example:  
+  ```python  
+  from graphicss import *
+
+  win = GraphWin("Test Window", 400, 400)
+
+  aCircle = Circle(Point(100, 100), 50)
+  aCircle.draw(win)
+
+  while not win.isClosed():
+      mousePosition = win.checkMousePosition()
+      if aCircle.containsPoint(mousePosition):
+          aCircle.setFill("black")
+      else:
+          aCircle.setFill("white")
+  ```  
 
 ## Keyboard Presses
 This section coming soon.
