@@ -37,9 +37,9 @@ Objects can either be drawn during initial setup or inside the loop. The loop mu
   while True:  
       leftClick = win.checkMouse(1)  
       rightClick = win.checkMouse(2)  
-      if clickedOn(aCircle, leftClick):  # If the coordinates of the leftClick are inside aCircle  
+      if aCircle.containsPoint(leftClick):  # If aCircle contains the leftClick point  
           aCircle.move(5, 5)  
-      elif clickedOn(aCircle, rightClick):  
+      elif aCircle.containsPoint(rightClick):  
           aCircle.move(-5, -5)  
       elif rightClick is not None or leftClick is not None:  
           win.close()  
