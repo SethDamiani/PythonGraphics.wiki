@@ -44,6 +44,9 @@ All objects are initially created unfilled with a black outline. All graphics ob
 
 ### Point Object
 
+`Point` objects are unique. They can be drawn like regular graphics objects, but they are also used to represent coordinates throughout the library. `Point` objects are used to construct all other Graphics Objects, e.g.  
+`box = Rectangle(`**`Point(50, 35)`**`, `**`Point(128, 203)`**`)`.
+
 Constructor:
 
 - **`Point(x, y)`**  
@@ -59,6 +62,10 @@ Methods:
 - **`getY()`**  
   Returns the y coordinate of the point.  
   Example: `yValue = aPoint.getY()`  
+
+- **`isInside(object)`**  
+  Returns `True` if the point is located inside the given object.  
+  Example: `print(Point(50, 78).isInside(aCircle))`  
 
 ### Line Object
 
@@ -83,6 +90,10 @@ Methods:
   Returns the corresponding endpoint of the line segment as a Point object.  
   Example: `startPoint = aLine.getP1()`  
 
+- **`containsPoint(point)`**  
+  Returns `True` if the given point is located along the line segment.  
+  Example: `if not aLine.containsPoint(point): break`  
+
 ### Circle Object
 
 Constructor:
@@ -106,6 +117,10 @@ Methods:
   These are the opposite corners of a square that surrounds the circle.  
   Example: `cornerPoint = aCircle.getP1()`  
 
+- **`containsPoint(point)`**  
+  Returns `True` if the given point is located inside the circle.  
+  Example: `if not aCircle.containsPoint(point): break`  
+
 ### Rectangle Object
 
 Constructor:
@@ -123,6 +138,11 @@ Methods:
 - **`getP1()`**, **`getP2()`**  
   Returns a clone of the corresponding point used to construct the rectangle.  
   Example: `cornerPoint = aRectangle.getP1()`  
+
+- **`containsPoint(point)`**  
+  Returns `True` if the given point is located inside the rectangle.  
+  Example: `if not aRectangle.containsPoint(point): break`  
+
 
 ### Oval Object
 
@@ -156,6 +176,11 @@ Methods:
 - **`getPoints()`**  
   Returns a list containing the points used to construct the polygon.  
   Example: `pointList = aPolygon.getPoints()`  
+
+- **`containsPoint(point)`**  
+  Returns `True` if the given point is located inside the polygon.  
+  Example: `if not aShape.containsPoint(point): break`  
+
 
 ### Text Object
 
