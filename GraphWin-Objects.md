@@ -1,5 +1,3 @@
-# GraphWin Objects
-
 A GraphWin object represents a window on the screen where graphical images may be drawn. A program may define any number of GraphWins. The GraphWin constructor is as follows:
 
 
