@@ -1,4 +1,4 @@
-A GraphWin object represents a window on the screen where graphical images may be drawn. A program may define any number of GraphWins. The GraphWin constructor is as follows:
+A `GraphWin` object represents a window on the screen where graphical images may be drawn. A program may define any number of `GraphWin`s. The `GraphWin` constructor is as follows:
 
 
 - **`GraphWin(title, width, height)`**  
@@ -6,7 +6,7 @@ A GraphWin object represents a window on the screen where graphical images may b
   The parameters are optional; the default title is "Graphics Window", and the default size is 200 x 200 pixels.  
   Example: `win = GraphWin("Investment Growth", 640, 480)`  
 
-A GraphWin understands the following methods:
+A `GraphWin` understands the following methods:
 
 - **`plot(x, y, color)`**  
   Draws the pixel at (x, y) in the window.  
