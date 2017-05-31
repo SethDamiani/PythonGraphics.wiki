@@ -1,5 +1,3 @@
-# Graphics Objects
-
 The library provides the following classes of drawable objects: Point, Line, Circle, Oval, Rectangle, Polygon, Entry, and Text. All objects are initially created unfilled with a black outline. All graphics objects (except Point and Entry) support the following generic set of methods:
 
 - **`setFill(color)`**  
