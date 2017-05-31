@@ -38,3 +38,7 @@ A `GraphWin` understands the following methods:
   Similar to getKey, but does not pause for the user to press a key. Returns the last key that was pressed or "" if no key was pressed since the previous call to checkKey or getKey.  
   Example: `keyString = win.checkKey()`  
 
+- **`containsPoint(point)`**  
+  Returns `True` if the given point exists inside the window.  
+  Example: `if not win.containsPoint(point): break`  
+
