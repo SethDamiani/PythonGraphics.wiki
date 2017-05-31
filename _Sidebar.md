@@ -1,20 +1,20 @@
 ### Contents
 
-- Home
-- GraphWin Objects
-- Graphics Objects
-  - Point
-  - Line
-  - Circle
-  - Rectangle
-  - Oval
-  - Polygon
-  - Text
-  - Entry
-  - Image
-- Colors
-- Events
-  - Overview
-  - Mouse Clicks
-  - Mouse Hovers
-  - Keyboard Presses
+- [Home](https://github.com/SethDamiani/PythonGraphics/wiki)
+- [GraphWin Objects](https://github.com/SethDamiani/PythonGraphics/wiki/GraphWin-Objects)
+- [Graphics Objects](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects)
+  - [Point](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#point-object)
+  - [Line](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#line-object)
+  - [Circle](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#circle-object)
+  - [Rectangle](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#rectangle-object)
+  - [Oval](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#oval-object)
+  - [Polygon](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#polygon-object)
+  - [Text](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#text-object)
+  - [Entry](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#entry-object)
+  - [Image](https://github.com/SethDamiani/PythonGraphics/wiki/Graphics-Objects#image-object)
+- [Colors](https://github.com/SethDamiani/PythonGraphics/wiki/Colors)
+- [Events](https://github.com/SethDamiani/PythonGraphics/wiki/Events)
+  - [Overview](https://github.com/SethDamiani/PythonGraphics/wiki/Events#anatomy-of-an-interactive-graphyicspy-program)
+  - [Mouse Clicks](https://github.com/SethDamiani/PythonGraphics/wiki/Events#mouse-clicks)
+  - [Mouse Hovers](https://github.com/SethDamiani/PythonGraphics/wiki/Events#mouse-hovers)
+  - [Keyboard Presses](https://github.com/SethDamiani/PythonGraphics/wiki/Events#keyboard-presses)
