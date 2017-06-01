@@ -18,3 +18,4 @@
   - [Mouse Clicks](https://github.com/SethDamiani/PythonGraphics/wiki/Events#mouse-clicks)
   - [Mouse Hovers](https://github.com/SethDamiani/PythonGraphics/wiki/Events#mouse-hovers)
   - [Keyboard Presses](https://github.com/SethDamiani/PythonGraphics/wiki/Events#keyboard-presses)
+  - [Putting It All Together](https://github.com/SethDamiani/PythonGraphics/wiki/Events#putting-it-all-together)
