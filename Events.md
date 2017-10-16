@@ -2,6 +2,7 @@
 An interactive graphics program generally contains the following sections: 
 - Initial setup of GraphWin and Graphics Objects
 - Main game loop
+
 Objects can either be drawn during initial setup or inside the loop. The loop must contain all game logic that depends on user input (mouse events or keyboard events).
 
 ## Mouse Clicks
@@ -151,39 +152,16 @@ from graphics import *
 graphicsWindow = GraphWin("My Program", 400, 400)
 
 # Build a house in graphics
-wall = Rectangle(Point(200, 100), Point(100, 200))
-wall.setFill("blue")
-wall.draw(graphicsWindow)
-door = Rectangle(Point(120, 140), Point(160, 200))
-door.setFill("lightblue")
-door.draw(graphicsWindow)
-doorhandle = Circle(Point(150, 170), 5)
-doorhandle.setFill("turquoise")
-doorhandle.draw(graphicsWindow)
-roof = Polygon(Point(100, 100), Point(200, 100), Point(150, 70))
-roof.setFill("yellow3")
-roof.draw(graphicsWindow)
+wall = Rectangle(Point(200, 100), Point(100, 200), fill="blue").draw(graphicsWindow)
+door = Rectangle(Point(120, 140), Point(160, 200), fill="lightblue").draw(graphicsWindow)
+doorhandle = Circle(Point(150, 170), 5, fill="turquoise").draw(graphicsWindow)
+roof = Polygon(Point(100, 100), Point(200, 100), Point(150, 70), fill="yellow3").draw(graphicsWindow)
 
 # Build the mouse status objects
-mouseStatus = Rectangle(Point(10, 240), Point(390, 390))
-mouseStatus.setWidth(5)
-mouseStatus.draw(graphicsWindow)
-textSize = 20
-mouseLocation = Text(Point(200, 275), "Mouse Location: (---, ---)")
-mouseLocation.setSize(textSize)
-mouseLocation.setStyle("bold")
-mouseLocation.setFace("courier")
-mouseLocation.draw(graphicsWindow)
-clickLocation = Text(Point(200, 325), "Click Location: (---, ---)")
-clickLocation.setSize(textSize)
-clickLocation.setStyle("bold")
-clickLocation.setFace("courier")
-clickLocation.draw(graphicsWindow)
-clickButton = Text(Point(200, 365), "Click Button: -----")
-clickButton.setSize(textSize)
-clickButton.setStyle("bold")
-clickButton.setFace("courier")
-clickButton.draw(graphicsWindow)
+mouseStatus = Rectangle(Point(10, 240), Point(390, 390), width=5).draw(graphicsWindow)
+mouseLocation = Text(Point(200, 275), "Mouse Location: (---, ---)", size=20, style="bold", face="courier").draw(graphicsWindow)
+clickLocation = Text(Point(200, 325), "Click Location: (---, ---)", size=20, style="bold", face="courier").draw(graphicsWindow)
+clickButton = Text(Point(200, 365), "Click Button: -----", size=20, style="bold", face="courier").draw(graphicsWindow)
 
 # Main loop
 while not graphicsWindow.isClosed():  # Exit program cleanly if 'x' button is pressed
