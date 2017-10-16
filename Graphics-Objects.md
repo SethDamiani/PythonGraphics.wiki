@@ -9,7 +9,17 @@ The library provides the following classes of drawable objects:
 - [Entry](#entry-object)
 - [Image](#image-object)
 
-All objects are initially created unfilled with a black outline. All graphics objects (except Point, Image and Entry) support the following generic set of methods:
+All  graphics objects are initially created unfilled with a black outline. 
+
+All graphics objects support keyword arguments in their constructors that correspond to their available methods, i.e. `Text` objects support `fill`, `size`, `style`, and `face`.
+Example:
+
+`textObject = Text(Point(50, 50), "Hello world", fill="red", style="bold")`
+
+Graphics objects also support method chaining, i.e.:
+`textObject.setText("Hi").setFill("blue")`
+
+All graphics objects (except Point, Image and Entry) support the following generic set of methods:
 
 - **`setFill(color)`**  
   Sets the interior of the object to the given color.  
